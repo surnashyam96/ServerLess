@@ -7,6 +7,7 @@ def lambda_handler(event, context):
 
     input = event
     print(event)
+    print("naresh has the capacity to do whatever")
 
     return {
         "statusCode": 200,
